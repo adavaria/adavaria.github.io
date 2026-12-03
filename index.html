@@ -122,7 +122,7 @@
         <li><strong><a href="https://virtualcellmodels.cziscience.com/model/decoder-tcr" target="_blank" rel="noopener">DecoderTCR</a> (<a href="https://icml.cc/virtual/2026/poster/60562" target="_blank" rel="noopener">ICML 2026</a>).</strong> In collaboration with CZ Biohub Chicago, curated training data for successive versions of a masked protein language model for TCR-pMHC recognition and benchmarked each version (0.96 AUROC zero-shot pMHC binding; 0.76 AUROC epitope-specific TCR).</li>
         <li><strong>Protein structure prediction benchmarking toolkit (<a href="https://neurips.cc/virtual/2026/loc/sydney/161130" target="_blank" rel="noopener">NeurIPS 2026 Workshop</a>).</strong> Built a toolkit that benchmarks deep learning models on TCR-pMHC complex prediction and used it to evaluate 87 complexes released after the AlphaFold3 training cutoff.
           <ul>
-            <li>Designed <em>PDBFrame</em>, a pandas-based Python object for efficient protein structure management and manipulation.</li>
+            <li>Designed <a href="https://github.com/akdslab/PDBFrame" target="_blank" rel="noopener"><em>PDBFrame</em></a>, a pandas-based Python object for efficient protein structure management and manipulation.</li>
             <li>Automated chain type detection, gene/allele identification, and residue matching with truncation and missing-residue handling.</li>
             <li>Benchmarked AlphaFold2/3, Boltz-1/2, TCRmodel2, Protenix, and ESMFold2 on immunology-specific metrics: RMSD, DockQ, LDDT, and docking angles.</li>
             <li>Built a specialized database for MSA generation tailored to TCR-pMHC complexes.</li>
@@ -184,6 +184,19 @@
 <section class="section" id="projects">
   <div class="container">
     <h2>Projects</h2>
+
+    <article class="project">
+      <img class="project__img" src="assets/img/projects/tcrstruct.png" alt="TCRStruct banner: a TCR alpha/beta docking its CDR loops onto a peptide-MHC, next to a PDBFrame table of residues with IMGT labels and regions">
+      <div class="project__body">
+        <h3>TCRStruct &amp; PDBFrame <span class="muted">· TCR-pMHC structure analysis &amp; benchmarking</span></h3>
+        <p><strong>TCRStruct</strong> is a Python library and command line tool for T-cell receptor-peptide-MHC complexes. From structural or sequence data, it identifies each chain, the MHC allele, the TCR genes and species, the CDRs and peptide core, and gives every residue its IMGT label, so the same region means the same residues in any entry. It describes how the TCR docks, benchmarks AlphaFold&nbsp;3, Boltz, TCRmodel2 and other structure predictions against experimental structures, and builds clean, standardized TCR-pMHC data sets from public databases.</p>
+        <p>It is built on <strong>PDBFrame</strong>, a general library that represents protein structures and sequences as pandas tables. PDBFrame handles reading and fetching structures, selections and contacts, scoring models against a reference, and interactive 3D views linked to the sequence.</p>
+        <ul class="tags">
+          <li>Structural biology</li><li>TCR-pMHC</li><li>Structure prediction</li><li>Python</li><li>CLI</li>
+        </ul>
+        <p class="pub__links"><a href="https://github.com/akdslab/tcrstruct" target="_blank" rel="noopener">TCRStruct</a><a href="https://github.com/akdslab/PDBFrame" target="_blank" rel="noopener">PDBFrame</a></p>
+      </div>
+    </article>
 
     <article class="project">
       <img class="project__img" src="assets/img/projects/xie-spp.png" alt="XIE-SPP turns a crystal structure into a 3D voxel image and predicts synthesizability and formation energy">
